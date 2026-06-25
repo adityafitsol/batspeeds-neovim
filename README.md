@@ -1,9 +1,36 @@
-**This repo is supposed to be used as config by NvChad users!**
+# Batspeed's Neovim
 
-- The main nvchad repo (NvChad/NvChad) is used as a plugin by this repo.
-- So you just import its modules , like `require "nvchad.options" , require "nvchad.mappings"`
-- So you can delete the .git from this repo ( when you clone it locally ) or fork it :)
+Personal Neovim configuration for **low-level engineering**, **software engineering**, **reverse engineering**, and **cybersecurity**.
 
-# Credits
+> **Batspeed** is my cybersecurity alias.
 
-1) Lazyvim starter https://github.com/LazyVim/starter as nvchad's starter was inspired by Lazyvim's . It made a lot of things easier!
+## Stack
+
+* NvChad
+* Treesitter
+* Mason
+* LSP
+* Telescope
+* LazyGit
+* Harpoon
+* Flash.nvim
+* Trouble.nvim
+* DAP
+* Git Integration
+* Beautiful UI
+* File Explorer
+* Python
+* C
+* C++
+* JavaScript
+* TypeScript
+* Lua
+* Bash
+
+## Focus
+
+* Software Engineering
+* Low-Level Engineering
+* Reverse Engineering
+* Malware Analysis
+* Cybersecurity
